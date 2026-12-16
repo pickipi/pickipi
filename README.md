@@ -17,6 +17,8 @@
 
 - 📝 I regularly write articles on : [My Blog](https://lefton.tistory.com/)
 
+- 🚀 Portfolio : [포트폴리오](https://drive.google.com/file/d/1T1ziFISlFc8-KLSmTTUtgF_K5CrcP1q1/view?usp=sharing)
+
 - 📫 How to reach me : **sewd1224@gmail.com**
 
 <!--
@@ -30,8 +32,6 @@
 - 📄 Projects (2) : 🚀 [블랙홀 키우기 게임](https://m.youtube.com/shorts/5oUQBDzKEyQ)
 
 - 📄 Projects (3) : 🚀 [십이간지 연애유형 테스트](https://whats-in-yours.netlify.app/)
-
-- 📄 Projects (4) : 🚀 [모먼트리 - Team Project](https://www.momentree.site/)
 
 <h2 align="center">🔥Tech Stack🔥</h2>
 
